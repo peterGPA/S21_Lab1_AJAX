@@ -7,6 +7,7 @@ namespace ZombieParty.Models
 {
     public class Zombie
     {
+        public bool IsFavorite;
         public int Id { get; set; }
 
         [DisplayName("Name")]
